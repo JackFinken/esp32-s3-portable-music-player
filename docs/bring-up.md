@@ -1,45 +1,39 @@
-# Building and debugging V1
+# Assembly and debugging
 
-I started by testing the individual components on breakout boards before moving to my own PCB. Having already worked with the display, storage and audio components helped, but getting everything working together on the custom board brought up some new problems.
+After testing the individual components on breakout boards, I had my custom PCB manufactured and assembled the first prototype by hand. I started with the power circuitry, then worked on programming the ESP32-S3 and getting the peripherals working one section at a time.
 
 ## Power and programming
 
-During initial bring-up I discovered that the battery connector polarity was reversed. Correcting the wiring allowed me to continue testing the board. I checked the power rails with a multimeter and later measured a stable 3.3 V at the ESP32-S3.
+USB programming was one of the first things I struggled with. I checked the power rails and revisited the USB connections and EN/BOOT setup before I was able to move on to testing the rest of the board.
 
-I also had intermittent USB/JTAG enumeration and programming problems. A stable supply helped narrow down the troubleshooting, but it didn't explain every issue I was seeing. I eventually got the ESP32-S3 programmed and running the player firmware. I don't want to carry the same programming difficulties into V2, so I'm planning to revisit the EN/reset circuitry and make the test points and USB connections easier to access.
+Working on the physical PCB made me realize how much easier troubleshooting would have been with more test points and clearer silkscreen labels. For V2, I want to improve those and revisit the reset and programming circuitry.
 
-## FLAC playback
+## FLAC playback and memory allocation
 
-At first, FLAC files would fail to play. The serial logs helped me narrow down one of the problems:
+Getting FLAC files to decode reliably took some work. The decoder needs large buffers, and the ESP32-S3 has both internal RAM and external PSRAM. I had to be deliberate about which buffers went where rather than relying on the default memory allocation.
 
-| Memory reported by the firmware | Size |
-| --- | ---: |
-| Requested decoder output buffer | 36,864 bytes |
-| Total free heap | 47,120 bytes |
-| Largest available free block | 31,744 bytes |
+The FLAC bridge allocates its input and decoded output buffers in PSRAM, and the local copy of microFLAC has configurable memory allocation. The firmware also uses internal RAM for DMA-capable buffers.
 
-Although there was enough free memory in total, there wasn't a large enough block for the decoder's request. I changed the memory configuration to make use of the ESP32-S3's external PSRAM. The FLAC bridge allocates its input and decoded-output buffers in PSRAM, and the local copy of microFLAC uses configurable memory allocation with a preference for PSRAM. The firmware also uses internal RAM for buffers that need DMA-capable memory.
+The relevant code is in [flac_bridge.cpp](../firmware/main/flac_bridge.cpp) and [alloc.h](../firmware/components/micro-flac/src/alloc.h).
 
-See [flac_bridge.cpp](../firmware/main/flac_bridge.cpp) and [alloc.h](../firmware/components/micro-flac/src/alloc.h) for the relevant code.
+## Debugging the audio noise
 
-## Audio noise
+I noticed audible noise at the headphone output during testing. Since noise had been one of my biggest concerns when designing the board, I initially suspected the power supply or audio circuitry and used my oscilloscope to investigate.
 
-After getting FLAC playback working, I noticed some static in the headphone output. I initially suspected the hardware because I had spent so much time separating the audio circuitry from the switching regulator and filtering the power supplies.
+Eventually, I tracked the noise down to a mistake I'd made with PSRAM allocation in the firmware. Once I corrected that, the noise disappeared.
 
-I used an oscilloscope to investigate the audio path and continued debugging the software. After correcting the PSRAM allocation, the audible noise was gone. This taught me a lot about how closely firmware and hardware can affect each other in an embedded audio system.
+This was one of the more interesting problems I ran into because the issue was showing up at the analog output, but the cause was in the software.
 
-I still want to improve the grounding and power distribution in V2 and add hardware muting. I haven't done formal measurements of THD+N, dynamic range, noise floor or battery life, so I don't have quantitative results to compare yet.
+## Mechanical design and rework
 
-## Mechanical design and hand-soldering
+I had the display connector oriented incorrectly for the way I wanted to mount the display. I also wasn't happy with the buttons I had chosen. For V2, I want to check the orientation of the connectors and the mechanical fit of the display and controls before ordering the board.
 
-The J3 display connector was oriented incorrectly for my intended mounting arrangement, and the part I ordered didn't fit as intended. I also wasn't happy with my button choices for the enclosure.
+After getting the full player working, I damaged a few pads during hand-soldering and rework. Some lifted or were destroyed, and the original physical prototype is no longer fully functional. It was frustrating, but it happened after I had already tested the complete playback system.
 
-During hand-soldering and rework, I lifted a PCB pad. That made repairing the board more difficult and showed me why I need to think about assembly and rework when designing the layout, not just whether the traces fit.
+I'm planning to make V2 easier to assemble and rework, add more test points and use a stencil where appropriate for the smaller components.
 
-For V2 I want to check the connector orientation and mechanical fit before ordering the board, improve the controls, leave better access to components and test points, and use a stencil for smaller ICs where appropriate.
+## Results
 
-## What I want to improve in V2
+V1 was a fully functional music player before the rework damage. I could play music from the microSD card through wired headphones and use the display and physical controls. I haven't done formal measurements of distortion, headphone output power, noise floor or battery runtime yet.
 
-The first board worked, but I want the next board to be easier to assemble, test and use. Some of the changes are fixes for mistakes I made on V1, while others are improvements I want to make to the audio circuitry, storage and wireless capabilities.
-
-See my [V2 plans](v2-roadmap.md) for the design changes I'm working on. These are still plans rather than fixes I've tested on a second board.
+I'm using what I learned from building and debugging this board to improve the next revision. See my [V2 plans](v2-roadmap.md) for what I'm working on now.

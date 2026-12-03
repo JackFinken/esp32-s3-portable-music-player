@@ -2,7 +2,7 @@
 
 A portable music player that I designed and built from scratch using an ESP32-S3 and a custom four-layer PCB. It plays lossless FLAC files from a microSD card through wired headphones.
 
-**Current status:** I built and tested a fully working V1 prototype. I'm now working on V2.
+**Current status:** V1 was built and tested as a fully working music player. The original board was later damaged during rework, and I'm now working on V2.
 
 | Front of PCB | Back of PCB |
 | --- | --- |
@@ -12,11 +12,11 @@ A portable music player that I designed and built from scratch using an ESP32-S3
 
 ## Why I built it
 
-I've always enjoyed listening to music, and I wanted to build a portable player that I would actually use. My goal was to be able to listen to high-bit-depth, lossless audio files with a simple, responsive interface and clean audio output.
+I've always enjoyed music, and I wanted a dedicated player for my own lossless files, especially high-bit-depth FLAC. I liked the idea of having something built around listening to music rather than just using my phone.
 
-I initially wanted to support both wired headphones and high-quality Bluetooth audio. However, the ESP32-S3 doesn't support Bluetooth Classic or A2DP, so I decided to focus on getting the best wired audio experience I could with V1.
+My original plan was to support both wired headphones and high-quality Bluetooth audio. The ESP32-S3 doesn't support Bluetooth Classic A2DP, which most conventional wireless headphones use, so I focused V1 on wired listening instead. I still wanted microSD storage, a display and physical controls so it would feel like a proper standalone player.
 
-I started with individual breakout boards to test the different components before designing a custom PCB in KiCad. I wanted to bring the audio circuitry, power management, storage, display and controls together on one board and write the firmware to run it.
+I started by testing the individual components on breakout boards before designing and assembling my own four-layer PCB. Getting the complete player working taught me a lot about how the hardware and firmware interact.
 
 ## How it works
 
@@ -48,7 +48,7 @@ flowchart LR
     BAT --> FG[MAX17048 fuel gauge]
 ```
 
-The MAX17048 is included in the hardware design, although I haven't implemented battery monitoring in this version of the firmware.
+The MAX17048 is included in the hardware design for battery monitoring. The firmware in this repository is focused on playback and does not include a MAX17048 driver.
 
 ## Hardware
 
@@ -74,7 +74,7 @@ I kept the DAC and headphone amplifier away from the buck-boost converter and it
 
 The PCB is 50 × 110 mm and 1.6 mm thick. I used four layers so I could have a dedicated ground plane and power layer while routing most signals on the top and bottom layers. I paid particular attention to return paths, the switching regulator layout and antenna clearance.
 
-I added an MCP23008 I2C GPIO expander to give myself more I/O for the controls without using up as many pins on the ESP32-S3.
+GPIO pins started getting tight once I accounted for the display, encoder, buttons, storage, audio and battery monitoring. I added an MCP23008 GPIO expander over I2C to get eight more digital I/O pins without switching microcontrollers. That left more ESP32-S3 pins available for interfaces like I2S and the SD card.
 
 For more details, see my [hardware design notes](docs/hardware.md).
 
@@ -92,35 +92,33 @@ See the [firmware folder](firmware/) for the source code and build instructions.
 
 ## Challenges I ran into
 
-I had the PCB manufactured, hand-soldered the components and programmed the ESP32-S3. I eventually got a fully working player, but getting there involved quite a bit of troubleshooting on both the hardware and software sides.
+After the PCBs arrived, I assembled the first prototype by hand and started testing one section at a time. I checked the power rails, worked on programming the ESP32-S3 and then brought up the peripherals. I eventually got a fully working player with music playback, a display and physical controls.
 
-### Power and initial bring-up
+### Power and programming
 
-One of the first mistakes I made was getting the polarity of the battery connector wrong. I corrected the connector wiring and was able to continue testing the power circuitry. I also ran into intermittent USB programming issues during bring-up, even when I had a stable 3.3 V supply at the ESP32-S3.
+USB programming was an early headache. I had to revisit the USB connections and EN/BOOT setup and make a few fixes before I could move on to the rest of the system.
 
-For V2, I want to make the power circuitry easier to test, double-check connector polarity, add a physical power switch and improve the EN/reset and programming circuitry. More accessible test points and clearer silkscreen should also make it easier to isolate problems instead of having to probe small component pads.
+One thing I would change immediately is adding more test points and clearer silkscreen labels. Both would have made it much easier to check the power rails and signals without having to probe small component pads. I'm also revisiting the reset and programming circuitry in V2.
 
-### FLAC decoding and memory management
+### FLAC decoding and audio noise
 
-Initially, every attempt to play a FLAC file would fail. After looking through the serial logs, I found that the decoder needed to allocate a 36,864-byte output buffer, but the largest available block of memory was only 31,744 bytes. There was enough free memory overall, just not enough in one suitable block.
+Getting FLAC playback working was one of the more challenging parts of the firmware. The decoder needs relatively large buffers, and I had to be careful about how much internal RAM was available and where I allocated memory. I changed the memory allocation to make better use of PSRAM while keeping DMA-capable buffers in internal RAM.
 
-I corrected the way I was using PSRAM and configured the decoder to make use of the external memory. This allowed FLAC playback to work. I also had to be careful about which audio and display buffers were kept in internal RAM and which could be placed in PSRAM.
+I also ran into noise at the headphone output, which was especially frustrating after putting so much effort into the audio layout. I used my oscilloscope to investigate it and initially suspected something in the power or audio circuitry. Eventually, I tracked it down to a mistake I'd made with PSRAM allocation in the firmware. Once I fixed that, the noise disappeared.
 
-### Tracking down audio noise
+It was interesting to see how something that sounded like a hardware problem could actually be caused by code.
 
-Once I had playback working, I was still hearing noise through my headphones. I had spent a lot of time trying to keep noise out of the audio circuitry, so naturally I was concerned that I had made a mistake in my PCB layout or power supply design.
+### Display, buttons and hand-soldering
 
-I used my oscilloscope to investigate the issue and continued working through the firmware. After correcting my PSRAM allocation, the noise I was hearing was gone. This was one of the more interesting parts of the project for me because the problem was showing up at the analog output, even though the firmware was part of the cause.
+I got the display connector orientation wrong, and I wasn't happy with the buttons I had chosen. Both are things I want to correct in V2 by checking how the display and controls fit together before ordering the next PCB.
 
-I haven't measured the noise floor, THD+N or dynamic range with dedicated audio test equipment yet. For V2, I want to improve the audio power supply and grounding and do more thorough testing of the finished audio stage.
+After getting the player working, I also damaged a few pads while hand-soldering and reworking components. Some of the pads lifted or were destroyed, so the original physical prototype is no longer fully functional. This happened after I had already verified that the player worked as a complete system.
 
-### Display, buttons and assembly
+For V2, I want to make the PCB easier to assemble, test and rework. I'm planning to leave better access to components and use a stencil where appropriate for the smaller ICs.
 
-I got the orientation of the display connector wrong, which made it difficult to fit the display the way I had intended. I also wasn't happy with the buttons I had chosen or how they would fit into the enclosure.
+I haven't done formal measurements of distortion, headphone output power, noise floor or battery runtime, so I'm leaving those numbers out for now.
 
-Hand-soldering the smaller components was another challenge. I lifted a PCB pad during rework, which made troubleshooting and repairing that section of the board more difficult. For V2, I want to check the mechanical fit of the display and controls before ordering the PCB, pay more attention to assembly and rework access, and use a stencil where appropriate for the smaller ICs.
-
-V1 still gave me a fully functional prototype. The issues I ran into are a large part of why I want to build another revision rather than stop with the first board. I've included more details in my [bring-up and debugging notes](docs/bring-up.md).
+I've included more detail in my [bring-up and debugging notes](docs/bring-up.md).
 
 ## What I'm changing in V2
 

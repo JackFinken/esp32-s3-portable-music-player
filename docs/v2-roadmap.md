@@ -1,6 +1,6 @@
 # Plans for V2
 
-V1 worked, but I want to improve the audio circuitry, controls, mechanical design and overall size. I'm still working on the new schematic, so these are plans rather than features I've built and tested.
+I got V1 working before damaging some of the pads during rework. For V2, I want to fix the things I wasn't happy with and improve the audio circuitry, controls, mechanical design and overall size. I'm still working on the new schematic, so these are plans rather than features I've built and tested.
 
 | Area | What I want to improve |
 | --- | --- |
