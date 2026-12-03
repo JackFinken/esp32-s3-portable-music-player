@@ -22,7 +22,7 @@ flowchart LR
     AMP --> HP[3.5 mm headphones]
     MCU -->|SPI| LCD[TFT display]
     CTRL[Physical controls] --> MCU
-    GPIO[MCP23008 GPIO expander] <-->|I2C| MCU
+    GPIO[I2C GPIO expander] <-->|I2C| MCU
     FG[MAX17048 fuel gauge] <-->|I2C| MCU
 ```
 
@@ -51,7 +51,7 @@ flowchart LR
 | Charging and power path | BQ24075 | Single-cell lithium battery charging and system power management |
 | Voltage regulation | TPS63070 | Regulated 3.3 V supply across the battery discharge range |
 | Battery monitoring | MAX17048 | Battery state-of-charge estimation |
-| GPIO expansion | MCP23008 | Additional I/O over I2C |
+| GPIO expansion | I2C GPIO expander | Additional I/O over I2C |
 | User interface | TFT display, rotary encoder and buttons | Local navigation and playback controls |
 | USB | USB-C | Charging and programming/debug interface |
 | PCB | 50 × 110 mm, four layers | Integrated power, digital and analog circuitry |
@@ -60,7 +60,7 @@ flowchart LR
 
 Clean headphone audio was a central design requirement. Switching regulators, digital interfaces and storage activity can introduce interference into sensitive analog circuitry, particularly when they share a compact board.
 
-I placed the DAC and headphone amplifier away from the buck-boost converter and its inductor, used ferrite-bead filtering on the audio and microSD power branches, and included local decoupling close to the IC supply pins. The four-layer stackup uses dedicated ground and power layers with signal routing primarily on the outer layers. A continuous ground reference, controlled return paths, compact switching-current loops, ground stitching and antenna clearance were important layout considerations.
+I placed the DAC and headphone amplifier away from the buck-boost converter and its inductor, used ferrite-bead filtering on the audio and microSD power branches, and included local decoupling close to the IC supply pins. The four-layer stackup uses dedicated ground and power layers with signal routing primarily on the outer layers. A continuous ground reference, controlled return paths, compact switching-current loops, and antenna clearance were layout considerations.
 
 These choices were intended to minimize audible interference while maintaining a compact design. They are design measures, not a claim of independently measured noise-floor or distortion performance.
 
@@ -80,7 +80,7 @@ This was an important lesson in debugging embedded systems: a symptom at the ana
 
 ## Lessons from V1 and the next revision
 
-Although V1 successfully operated, the physical design exposed several areas for improvement. The display connector orientation was incorrect for the intended mechanical arrangement, the buttons were not ideal for the enclosure, and some pads were damaged during hand soldering and rework. These issues later left parts of the prototype nonfunctional.
+Although V1 successfully operated, the physical design exposed several areas for improvement. The display connector orientation was incorrect for the intended mechanical arrangement, the buttons were not ideal for the enclosure, and some hand-soldered components presented assembly and reliability issues.
 
 V2 is a separate design iteration focused on improving assembly, usability and audio performance without losing what worked in V1. Planned changes include:
 
