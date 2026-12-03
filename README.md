@@ -16,7 +16,7 @@ High-quality wireless audio was an initial goal, but the ESP32-S3 does not suppo
 
 ```mermaid
 flowchart LR
-    SD[microSD] -->|SD interface| MCU[ESP32-S3]
+    SD[microSD] -->|4-bit SDMMC| MCU[ESP32-S3]
     MCU -->|I2S| DAC[PCM5102A DAC]
     DAC --> AMP[TPA6132A2 headphone amplifier]
     AMP --> HP[3.5 mm headphones]
@@ -66,9 +66,11 @@ These choices were intended to minimize audible interference while maintaining a
 
 ## Firmware
 
-The firmware was developed in C using ESP-IDF. It integrates local music storage, audio decoding, I2S output, display rendering, physical controls and battery monitoring. The ESP32-S3's external PSRAM provides additional memory for application buffers and the user interface.
+The V1 firmware was developed in C and C++ using ESP-IDF 5.5.3. The September 23, 2026 snapshot implements FLAC playback using microFLAC 0.2.0, recursive microSD library scanning (up to 128 tracks), 32-bit PCM over I2S, dynamic sample-rate configuration, software volume control, and DAC/amplifier mute sequencing.
 
-The playback architecture reads audio from microSD, decodes it into PCM samples and streams those samples over I2S to the external DAC and headphone amplifier. The goal is to keep audio delivery stable while handling display updates and user input.
+The interface uses a custom framebuffer on a 240 × 320 ST7789 display, physical buttons and an ANO encoder on a dedicated Seesaw I2C interface. FreeRTOS playback tasks, USB serial diagnostics, a test-tone generator and explicit PSRAM/internal memory allocation support bring-up and debugging.
+
+This firmware snapshot supports FLAC, not MP3 or WAV decoding. Battery monitoring is a hardware feature; MAX17048 communication is not implemented in this snapshot. See [firmware documentation](firmware/README.md) for source availability and build status.
 
 ## Bring-up and debugging
 
@@ -100,10 +102,10 @@ See [V2 roadmap](docs/v2-roadmap.md) for the distinction between proposed and im
 | [docs/bring-up.md](docs/bring-up.md) | Debugging experience and validation status |
 | [docs/v2-roadmap.md](docs/v2-roadmap.md) | Planned next-revision improvements |
 | [hardware/](hardware/) | Publication status for KiCad source and manufacturing files |
-| [firmware/](firmware/) | Publication status for the verified ESP-IDF project |
+| [firmware/](firmware/) | V1 ESP-IDF firmware and build information |
 | [media/](media/) | Location for real board photographs and renders |
 
-This repository documents the working V1 prototype. The final as-built schematic, PCB source, firmware revision and original photographs have not yet been uploaded here; older development files are deliberately excluded until the final versions are identified. No benchmark measurements or build instructions are claimed without supporting files.
+This repository documents the working V1 prototype. The final as-built schematic, PCB source and original photographs are pending publication. See the linked firmware directory for its current publication and validation status. No instrumented audio-performance measurements are claimed.
 
 ## Author
 
