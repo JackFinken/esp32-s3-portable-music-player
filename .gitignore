@@ -1,0 +1,15 @@
+# ESP-IDF generated files
+build/
+managed_components/
+sdkconfig.old
+# IDE / local settings
+.idea/
+.vscode/
+# KiCad local and generated files
+*.kicad_prl
+*-backups/
+*.lck
+fp-info-cache
+# OS
+.DS_Store
+Thumbs.db
