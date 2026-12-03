@@ -22,7 +22,7 @@ flowchart LR
     AMP --> HP[3.5 mm headphones]
     MCU -->|SPI| LCD[TFT display]
     CTRL[Physical controls] --> MCU
-    GPIO[I2C GPIO expander] <-->|I2C| MCU
+    GPIO[MCP23008 GPIO expander] <-->|I2C| MCU
     FG[MAX17048 fuel gauge] <-->|I2C| MCU
 ```
 
@@ -47,20 +47,20 @@ flowchart LR
 | Processing | ESP32-S3-WROOM-1-N16R8 | Dual-core MCU with 16 MB flash and 8 MB PSRAM |
 | Digital-to-analog conversion | PCM5102A | Stereo I2S audio DAC |
 | Headphone output | TPA6132A2 | Dedicated stereo headphone amplifier |
-| Storage | microSD | Removable local music library |
+| Storage | Molex 5025700893 microSD connector | Removable local music library |
 | Charging and power path | BQ24075 | Single-cell lithium battery charging and system power management |
 | Voltage regulation | TPS63070 | Regulated 3.3 V supply across the battery discharge range |
 | Battery monitoring | MAX17048 | Battery state-of-charge estimation |
-| GPIO expansion | I2C GPIO expander | Additional I/O over I2C |
+| GPIO expansion | MCP23008T-E/SS | Additional I/O over I2C |
 | User interface | TFT display, rotary encoder and buttons | Local navigation and playback controls |
-| USB | USB-C | Charging and programming/debug interface |
-| PCB | 50 × 110 mm, four layers | Integrated power, digital and analog circuitry |
+| USB | USB-C + TPD4E05U06DQAR | Charging, programming/debug and ESD protection |
+| PCB | 50 × 110 mm, 1.6 mm, four layers | Integrated power, digital and analog circuitry |
 
 ### Designing for low noise
 
 Clean headphone audio was a central design requirement. Switching regulators, digital interfaces and storage activity can introduce interference into sensitive analog circuitry, particularly when they share a compact board.
 
-I placed the DAC and headphone amplifier away from the buck-boost converter and its inductor, used ferrite-bead filtering on the audio and microSD power branches, and included local decoupling close to the IC supply pins. The four-layer stackup uses dedicated ground and power layers with signal routing primarily on the outer layers. A continuous ground reference, controlled return paths, compact switching-current loops, and antenna clearance were layout considerations.
+I placed the DAC and headphone amplifier away from the buck-boost converter and its inductor, used ferrite-bead filtering on the audio (L2, 600 Ω nominal impedance) and microSD (L3, 220 Ω nominal impedance) power branches, and included local decoupling close to the IC supply pins. The four-layer stackup uses dedicated ground and power layers with signal routing primarily on the outer layers. A continuous ground reference, controlled return paths, compact switching-current loops, and antenna clearance were layout considerations.
 
 These choices were intended to minimize audible interference while maintaining a compact design. They are design measures, not a claim of independently measured noise-floor or distortion performance.
 
@@ -105,7 +105,7 @@ See [V2 roadmap](docs/v2-roadmap.md) for the distinction between proposed and im
 | [firmware/](firmware/) | V1 ESP-IDF firmware and build information |
 | [media/](media/) | Location for real board photographs and renders |
 
-This repository documents the working V1 prototype. The final as-built schematic, PCB source and original photographs are pending publication. See the linked firmware directory for its current publication and validation status. No instrumented audio-performance measurements are claimed.
+This repository documents the working V1 prototype. The supplied KiCad archive confirms the component selections, board dimensions and four-layer layout. The prepared schematic, PCB sources, manufacturing exports and CAD renders are pending upload; physical prototype photographs are also pending. See the linked firmware directory for its current publication and validation status. No instrumented audio-performance measurements are claimed.
 
 ## Author
 

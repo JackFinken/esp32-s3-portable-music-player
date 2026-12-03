@@ -1,6 +1,6 @@
 # V1 hardware architecture
 
-The as-built prototype integrates power management, digital processing and audio output on a 50 × 110 mm four-layer PCB.
+The as-built prototype integrates power management, digital processing and audio output on a 50 × 110 mm, 1.6 mm four-layer PCB.
 
 ## Audio signal chain
 
@@ -10,14 +10,14 @@ The ESP32-S3 transfers decoded PCM samples over I2S to the PCM5102A stereo DAC. 
 
 USB-C supplies the BQ24075 single-cell charger and power-path controller. The TPS63070 buck-boost generates the system's 3.3 V rail as the battery voltage changes. The MAX17048 monitors battery state of charge. The prototype uses a nominal 3.7 V, 3000 mAh battery.
 
-Ferrite beads filter the audio and microSD supply branches. Local decoupling complements the filters. Component placement separates the audio circuitry from the switching power section.
+L2 (600 Ω nominal impedance) filters the AUDIO_3V3 branch, and L3 (220 Ω nominal impedance) filters the SD_3V3 branch. Local decoupling complements the filters. Component placement separates the audio circuitry from the switching power section.
 
 ## Digital interfaces
 
 - I2S: DAC audio data and clocks.
 - SPI: TFT display.
 - SD interface: removable microSD music storage.
-- I2C: fuel gauge and GPIO expansion.
+- I2C: MAX17048 fuel gauge and MCP23008T-E/SS GPIO expansion. The published firmware snapshot does not implement MAX17048 monitoring.
 - Physical buttons and rotary encoder: navigation and playback control.
 - USB: firmware programming and debugging.
 
@@ -34,4 +34,4 @@ The layout prioritizes physical separation between noise-sensitive analog circui
 
 ## Source status
 
-The final schematic and PCB files are not yet published. Exact component variants, pin assignments, ferrite values, connector orientation and manufacturing outputs should be checked against the final KiCad project before reproducing the board.
+The supplied KiCad 10.0 project contains the root schematic and all six referenced sheets, the PCB, BOM and archived fabrication outputs. The PCB outline confirms 50 × 110 mm and nominal thickness 1.6 mm. The BOM confirms ESP32-S3-WROOM-1-N16R8, MCP23008T-E/SS and Molex 5025700893. The external EasyEDA2KiCad libraries and 3D models are not included; the used symbols and placed footprints are embedded in the schematic and board. Source files and renders are prepared for upload. The archived August 21 DRC report is not a fresh check of the final board: the later report lists 231 warnings, zero errors and zero unconnected pads. Re-run ERC/DRC and verify fabrication files before manufacturing.
