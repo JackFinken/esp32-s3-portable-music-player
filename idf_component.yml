@@ -1,0 +1,3 @@
+dependencies:
+  esphome/micro-flac:
+    override_path: ../components/micro-flac

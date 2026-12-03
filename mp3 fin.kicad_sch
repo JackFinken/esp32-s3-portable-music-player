@@ -1,0 +1,290 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c2af878e-14bd-423c-bdbc-6c665decfbcf")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 13.97 15.24)
+		(size 101.6 80.01)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02fb7f9a-26f9-430b-ab2f-26b70f3f57ca")
+		(property "Sheetname" "Power Sheet"
+			(at 13.97 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 13.97 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 15.24)
+		(size 99.06 80.01)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "28b2ebcc-401d-4584-ae90-5fc8e8b5a992")
+		(property "Sheetname" "Controls"
+			(at 119.38 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Controls.kicad_sch"
+			(at 119.38 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 104.14)
+		(size 97.79 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3935b083-78f4-402d-b0fc-281c8ffed560")
+		(property "Sheetname" "ESP32"
+			(at 120.65 103.6824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32.kicad_sch"
+			(at 120.65 164.2114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 15.24)
+		(size 58.42 80.01)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56b21138-28c9-4675-84f4-18f8faff7b8b")
+		(property "Sheetname" "Storage"
+			(at 223.52 14.7824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Storage.kicad_sch"
+			(at 223.52 95.6314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 224.79 104.14)
+		(size 58.42 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "68590d86-1cf9-4ade-85ff-eaa82b588193")
+		(property "Sheetname" "Display"
+			(at 224.79 103.6824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Display.kicad_sch"
+			(at 224.79 164.2114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 13.97 102.87)
+		(size 101.6 92.71)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b528b5a0-f78c-478c-ac2b-f393fdf9e777")
+		(property "Sheetname" "Audio"
+			(at 13.97 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio.kicad_sch"
+			(at 13.97 196.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mp3 fin"
+				(path "/c2af878e-14bd-423c-bdbc-6c665decfbcf"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

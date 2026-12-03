@@ -1,0 +1,1567 @@
+** Drc report for MP3VER3.0.kicad_pcb **
+** Created on 2026-08-21T14:46:19 **
+** Report includes: Errors, Warnings **
+
+** Found 494 DRC violations **
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.7700 mm, 136.0600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(126.3000 mm, 128.7000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(114.7807 mm, 119.1000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(124.7750 mm, 94.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(123.7600 mm, 135.8200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.7700 mm, 135.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(126.2900 mm, 128.1900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(126.1900 mm, 136.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.5100 mm, 128.1700 mm): Blind via [GND] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.7700 mm, 134.0000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(114.7507 mm, 118.1600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.5400 mm, 128.6300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(124.7800 mm, 95.8600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.5500 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(114.6607 mm, 118.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(126.3100 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(126.4500 mm, 95.5100 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(124.7000 mm, 136.2900 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(125.2600 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(122.8800 mm, 97.1800 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(124.2500 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(125.2600 mm, 136.1500 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(119.0000 mm, 92.8000 mm): Via [I2C_SDA] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(120.3000 mm, 92.9000 mm): Via [I2C_SCL] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(125.4100 mm, 132.8600 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints; error
+    @(127.5600 mm, 126.2300 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(113.7307 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(114.0807 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(113.3707 mm, 119.1000 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(114.1107 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(113.3307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)
+    Rule: board setup constraints; error
+    @(113.7307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(139.8500 mm, 45.6600 mm): PTH pad [<no net>] of CN2
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(101.5625 mm, 130.1250 mm): PTH pad [<no net>] of SW1
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(101.5625 mm, 133.1250 mm): PTH pad [<no net>] of SW1
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(122.1000 mm, 139.7200 mm): PTH pad [<no net>] of USBC1
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints; error
+    @(127.9000 mm, 139.7200 mm): PTH pad [<no net>] of USBC1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1543 mm)
+    Local override; error
+    @(142.7800 mm, 108.7700 mm): PTH pad P$1 [<no net>] of 
+    @(144.5800 mm, 109.7600 mm): Blind via [3V3_MAIN] on F.Cu SIG1 - In2.Cu PWR
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1543 mm)
+    Local override; error
+    @(142.7800 mm, 108.7700 mm): PTH pad P$1 [<no net>] of 
+    @(144.5800 mm, 109.7600 mm): Blind via [3V3_MAIN] on F.Cu SIG1 - In2.Cu PWR
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1543 mm)
+    Local override; error
+    @(142.7800 mm, 108.7700 mm): PTH pad P$1 [<no net>] of 
+    @(144.5800 mm, 109.7600 mm): Blind via [3V3_MAIN] on F.Cu SIG1 - In2.Cu PWR
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0600 mm)
+    Local override; error
+    @(133.7150 mm, 81.9300 mm): Blind via [/Storage/SD_3V3] on F.Cu SIG1 - In2.Cu PWR
+    @(134.6500 mm, 82.4500 mm): Pad 10 [SD_CD] of Card1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)
+    Local override; error
+    @(126.7500 mm, 136.4800 mm): Pad 1 [GND] of R28 on F.Cu SIG1
+    @(126.7500 mm, 137.1200 mm): Pad 2 [Net-(USBC1-CC2)] of R28 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(127.4100 mm, 128.9500 mm): Pad 2 [VBAT] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(127.4100 mm, 128.4500 mm): Pad 3 [VBAT] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(126.6600 mm, 127.2000 mm): Pad 5 [VBUS_USB] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)
+    Local override; error
+    @(112.2807 mm, 117.6800 mm): Pad 2 [GND] of C11 on F.Cu SIG1
+    @(113.6207 mm, 118.1100 mm): Pad 9 [Net-(U2-L2)] of U2 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(125.6600 mm, 127.2000 mm): Pad 7 [/Power Sheet/LED_G] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)
+    Local override; error
+    @(123.7600 mm, 136.4100 mm): Pad 1 [GND] of R27 on F.Cu SIG1
+    @(123.7600 mm, 137.0500 mm): Pad 2 [Net-(USBC1-CC1)] of R27 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(124.4100 mm, 127.9500 mm): Pad 9 [/Power Sheet/LED_R] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(124.4100 mm, 128.4500 mm): Pad 10 [SYS_RAW] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(124.4100 mm, 128.9500 mm): Pad 11 [SYS_RAW] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2100 mm)
+    Rule: board setup constraints hole; error
+    @(134.6500 mm, 82.4500 mm): Pad 10 [SD_CD] of Card1 on F.Cu SIG1
+    @(133.7150 mm, 81.9300 mm): Blind via [/Storage/SD_3V3] on F.Cu SIG1 - In2.Cu PWR
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(124.4100 mm, 129.4500 mm): Pad 12 [Net-(U1-ILIM)] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(125.1600 mm, 130.2000 mm): Pad 13 [VBUS_USB] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1002 mm)
+    Local override; error
+    @(121.8000 mm, 138.4600 mm): Pad A1B12 [GND] of USBC1 on F.Cu SIG1
+    @(122.6000 mm, 138.4600 mm): Pad A4B9 [VBUS_USB] of USBC1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(125.6600 mm, 130.2000 mm): Pad 14 [Net-(U1-TMR)] of U1 on F.Cu SIG1
+    @(125.9100 mm, 128.7000 mm): Pad 17 [GND] of U1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1499 mm)
+    Local override; error
+    @(122.6000 mm, 138.4600 mm): Pad A4B9 [VBUS_USB] of USBC1 on F.Cu SIG1
+    @(123.2500 mm, 138.4600 mm): Pad B8 [unconnected-(USBC1-SBU2-PadB8)] of USBC1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(128.2000 mm, 138.4600 mm): Pad B1A12 [GND] of USBC1 on F.Cu SIG1
+    @(127.4000 mm, 138.4600 mm): Pad B4A9 [VBUS_USB] of USBC1 on F.Cu SIG1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1498 mm)
+    Local override; error
+    @(127.4000 mm, 138.4600 mm): Pad B4A9 [VBUS_USB] of USBC1 on F.Cu SIG1
+    @(126.7500 mm, 138.4600 mm): Pad B5 [Net-(USBC1-CC2)] of USBC1 on F.Cu SIG1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.0250 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(103.4100 mm, 53.1700 mm): Dimension '43.18' on F.Cu SIG1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.0250 mm; actual 0.0200 mm)
+    Rule: board setup constraints edge; error
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.1300 mm, 76.6000 mm): Pad 9 [GND] of Card1 on F.Cu SIG1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.0250 mm; actual 0.0200 mm)
+    Rule: board setup constraints edge; error
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.1300 mm, 89.5000 mm): Pad 9 [GND] of Card1 on F.Cu SIG1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(128.2300 mm, 56.8500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(118.4807 mm, 118.3600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 136.0600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.3000 mm, 128.7000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(107.5507 mm, 122.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(114.7807 mm, 119.1000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(107.6407 mm, 123.9100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.1800 mm, 50.5200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.0800 mm, 36.3200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(123.7600 mm, 135.8200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1700 mm, 51.8100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 135.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6507 mm, 111.9000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6307 mm, 114.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(124.2100 mm, 37.4200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(116.9800 mm, 38.6300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1800 mm, 51.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(138.2500 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(116.1007 mm, 117.4400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(132.4700 mm, 58.0600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.2900 mm, 128.1900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7200 mm, 50.5100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.1900 mm, 136.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(116.5600 mm, 41.3400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5100 mm, 128.1700 mm): Blind via [GND] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(139.0900 mm, 57.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(134.2800 mm, 54.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(107.6307 mm, 124.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(113.0100 mm, 45.0500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 134.0000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(114.7507 mm, 118.1600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 113.9900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7500 mm, 36.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(117.0000 mm, 41.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4700 mm, 44.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(135.1800 mm, 54.5400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(135.1800 mm, 53.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(130.4600 mm, 56.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5400 mm, 128.6300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(130.4400 mm, 57.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4600 mm, 44.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7700 mm, 37.2600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(107.5207 mm, 121.7200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(128.2400 mm, 56.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(134.2700 mm, 53.6000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 112.4400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(132.9100 mm, 58.3500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1900 mm, 35.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5500 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(116.9700 mm, 38.1000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(114.6607 mm, 118.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(134.7400 mm, 53.5800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.3100 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(138.6900 mm, 59.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4917 mm, 120.6254 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(113.0100 mm, 44.5900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6207 mm, 110.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(127.7100 mm, 35.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(139.1200 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 109.6800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(126.6300 mm, 50.5200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(139.0900 mm, 57.3200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(134.7300 mm, 54.0450 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(122.8900 mm, 125.7100 mm): Via [Net-(LED1--)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(115.2100 mm, 142.6600 mm): Via [Net-(LED1--)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(123.4400 mm, 125.9800 mm): Via [/Power Sheet/LED_G] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.4500 mm, 95.5100 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(124.7000 mm, 136.2900 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.2600 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.8800 mm, 97.1800 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(124.2500 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.2600 mm, 136.1500 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(122.1300 mm, 125.9600 mm): Via [/Power Sheet/LED_R] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(119.0000 mm, 92.8000 mm): Via [I2C_SDA] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(121.9100 mm, 111.0200 mm): Via [I2C_SDA] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(122.5400 mm, 110.3300 mm): Via [I2C_SCL] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(120.3000 mm, 92.9000 mm): Via [I2C_SCL] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(125.4100 mm, 132.8600 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(127.5600 mm, 126.2300 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7307 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.0807 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.3707 mm, 119.1000 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.1107 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.3307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(105.2300 mm, 132.3900 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(114.6407 mm, 120.6400 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(116.2907 mm, 119.7200 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.1400 mm, 125.9500 mm): Track [/Power Sheet/LED_R] on F.Cu SIG1, length 0.2700 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.4100 mm, 125.9500 mm): Track [/Power Sheet/LED_R] on F.Cu SIG1, length 2.8284 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.1300 mm, 125.9600 mm): Track [/Power Sheet/LED_R] on F.Cu SIG1, length 0.0141 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(119.4100 mm, 125.9600 mm): Track [/Power Sheet/LED_R] on B.Cu SIG2, length 9.1641 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.1300 mm, 125.9600 mm): Track [/Power Sheet/LED_R] on B.Cu SIG2, length 2.7200 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(112.9300 mm, 132.4400 mm): Track [/Power Sheet/LED_R] on B.Cu SIG2, length 10.2300 mm
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(128.2300 mm, 56.8500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(118.4807 mm, 118.3600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 136.0600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(126.3000 mm, 128.7000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(107.5507 mm, 122.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(114.7807 mm, 119.1000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(107.6407 mm, 123.9100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(126.1800 mm, 50.5200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(125.0800 mm, 36.3200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7750 mm, 94.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(123.7600 mm, 135.8200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1700 mm, 51.8100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 135.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6507 mm, 111.9000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6307 mm, 114.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(124.2100 mm, 37.4200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(116.9800 mm, 38.6300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1800 mm, 51.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(138.2500 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(116.1007 mm, 117.4400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(132.4700 mm, 58.0600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(126.2900 mm, 128.1900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7200 mm, 50.5100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(126.1900 mm, 136.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(116.5600 mm, 41.3400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5100 mm, 128.1700 mm): Blind via [GND] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(139.0900 mm, 57.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(134.2800 mm, 54.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(107.6307 mm, 124.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(113.0100 mm, 45.0500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.7700 mm, 134.0000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(114.7507 mm, 118.1600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 113.9900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7500 mm, 36.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(117.0000 mm, 41.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4700 mm, 44.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(135.1800 mm, 54.5400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(135.1800 mm, 53.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(130.4600 mm, 56.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5400 mm, 128.6300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(130.4400 mm, 57.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4600 mm, 44.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7800 mm, 95.8600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7700 mm, 37.2600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(107.5207 mm, 121.7200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(128.2400 mm, 56.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(134.2700 mm, 53.6000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 112.4400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(132.9100 mm, 58.3500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(128.1900 mm, 35.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.5500 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(116.9700 mm, 38.1000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(114.6607 mm, 118.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(134.7400 mm, 53.5800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(126.3100 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(138.6900 mm, 59.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(115.4917 mm, 120.6254 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(113.0100 mm, 44.5900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6207 mm, 110.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(127.7100 mm, 35.2700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(139.1200 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(109.6407 mm, 109.6800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(126.6300 mm, 50.5200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(139.0900 mm, 57.3200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(134.7300 mm, 54.0450 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(122.8900 mm, 125.7100 mm): Via [Net-(LED1--)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(115.2100 mm, 142.6600 mm): Via [Net-(LED1--)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(123.4400 mm, 125.9800 mm): Via [/Power Sheet/LED_G] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(126.4500 mm, 95.5100 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(124.7000 mm, 136.2900 mm): Via [USB_D+] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.2600 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(122.8800 mm, 97.1800 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(124.2500 mm, 137.4600 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.2600 mm, 136.1500 mm): Via [USB_D-] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(122.1300 mm, 125.9600 mm): Via [/Power Sheet/LED_R] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(119.0000 mm, 92.8000 mm): Via [I2C_SDA] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(121.9100 mm, 111.0200 mm): Via [I2C_SDA] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(122.5400 mm, 110.3300 mm): Via [I2C_SCL] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(120.3000 mm, 92.9000 mm): Via [I2C_SCL] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(125.4100 mm, 132.8600 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(127.5600 mm, 126.2300 mm): Via [VBUS_USB] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(113.7307 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(114.0807 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(113.3707 mm, 119.1000 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(114.1107 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(113.3307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.3000 mm)
+    Rule: netclass 'Default'; error
+    @(113.7307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(105.2300 mm, 132.3900 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(114.6407 mm, 120.6400 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4000 mm)
+    Rule: netclass 'Default'; error
+    @(116.2907 mm, 119.7200 mm): Buried via [Net-(U2-EN)] on F.Cu SIG1 - In2.Cu PWR
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(113.2633 mm, 47.2200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(114.5817 mm, 47.2200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.9000 mm, 47.2200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(117.2183 mm, 47.2200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(106.9600 mm, 69.6600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(107.7400 mm, 112.7100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(117.9400 mm, 36.9700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(127.0600 mm, 123.9400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.8100 mm, 136.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(147.0000 mm, 114.5600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.8200 mm, 107.6700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(123.8100 mm, 36.2600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.9900 mm, 124.8800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(117.7900 mm, 120.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.1700 mm, 125.4700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(114.4700 mm, 37.9100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.2650 mm, 92.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(114.4500 mm, 108.8300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(105.9400 mm, 95.5000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(116.3900 mm, 121.5900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.8150 mm, 59.5550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(135.5900 mm, 36.2550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.9100 mm, 90.0800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(109.9300 mm, 107.7300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.6900 mm, 60.7550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(143.9150 mm, 42.8050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.0700 mm, 37.2000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(113.2800 mm, 71.3900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(105.7000 mm, 71.8900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(136.1400 mm, 45.2050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(107.4600 mm, 97.2600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.2800 mm, 128.5600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.4600 mm, 66.8800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.4907 mm, 117.5250 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.2400 mm, 77.0550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(136.7900 mm, 95.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(116.6800 mm, 111.3400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(133.1700 mm, 75.0700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(134.7650 mm, 95.2800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(143.3250 mm, 90.9750 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(119.5400 mm, 141.0050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(114.3800 mm, 110.2200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.4900 mm, 90.9550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(142.2400 mm, 48.0800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.6300 mm, 122.2800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.9400 mm, 139.5400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.0300 mm, 115.7300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.2700 mm, 75.8200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(130.1500 mm, 140.9900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.0800 mm, 117.0200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(136.1400 mm, 46.2300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(126.0800 mm, 124.3900 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.0800 mm, 92.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(144.3900 mm, 75.0800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(105.5700 mm, 123.1600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(113.7907 mm, 121.7750 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(106.5657 mm, 121.7000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(117.8400 mm, 130.8050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(142.9150 mm, 60.4050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(142.9150 mm, 57.8050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(106.4407 mm, 123.9250 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(105.7500 mm, 133.9200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(135.5400 mm, 60.2300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.1900 mm, 50.2300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.4700 mm, 38.3700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(149.1900 mm, 114.7800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(125.7700 mm, 95.9400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.7400 mm, 135.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.0650 mm, 49.4800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(148.4300 mm, 107.5100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(148.5400 mm, 100.1050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(119.8900 mm, 46.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.9650 mm, 75.0800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(107.7400 mm, 113.6600 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.9150 mm, 133.9800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.9900 mm, 46.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.4700 mm, 37.4400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.4400 mm, 75.0800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.0900 mm, 89.3050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.2400 mm, 75.1050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(135.5900 mm, 39.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.5400 mm, 46.2300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(107.7400 mm, 114.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(143.8900 mm, 40.5550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(127.2650 mm, 69.5550 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(127.7900 mm, 96.1300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.1500 mm, 127.1100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(127.1000 mm, 124.8700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.0300 mm, 118.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(116.9700 mm, 36.9700 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(140.6900 mm, 48.1050 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.2900 mm, 58.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(132.8200 mm, 143.5400 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(131.9900 mm, 143.5300 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(134.5700 mm, 132.4800 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.7100 mm, 135.8100 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.1900 mm, 143.9500 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(135.5000 mm, 132.5000 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(132.7200 mm, 130.5400 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.1500 mm, 143.0200 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(133.7400 mm, 130.5300 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.1000 mm, 142.1700 mm): Blind via [GND] on In1.Cu GND - B.Cu SIG2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(133.7150 mm, 84.0300 mm): Blind via [/Storage/SD_3V3] on F.Cu SIG1 - In2.Cu PWR
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(138.9800 mm, 96.5900 mm): Track [3V3_MAIN] on In2.Cu PWR, length 2.0850 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(138.9800 mm, 96.5700 mm): Track [3V3_MAIN] on In2.Cu PWR, length 0.0200 mm
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(135.4500 mm, 41.4100 mm): Zone [Net-(U4-OUTR)] on F.Cu SIG1 and B.Cu SIG2, priority 20
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(142.3200 mm, 38.7100 mm): Zone [Net-(U4-SGND)] on B.Cu SIG2, priority 22
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.9000 mm, 111.7750 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(150.5500 mm, 110.0750 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(100.1225 mm, 73.8750 mm): Segment of U7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(100.1225 mm, 91.8750 mm): Segment of U7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(111.3200 mm, 145.8550 mm): Reference field of LED2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(137.3500 mm, 33.1300 mm): Segment of CN2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(142.3500 mm, 33.1300 mm): Segment of CN2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.8900 mm, 77.6200 mm): Segment of Card1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.8900 mm, 77.6200 mm): Segment of Card1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.8900 mm, 78.7200 mm): Segment of Card1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(98.8625 mm, 131.1250 mm): Segment of SW1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(98.8625 mm, 132.4250 mm): Segment of SW1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(149.9000 mm, 104.8000 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(150.5500 mm, 103.1000 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(120.5300 mm, 146.0200 mm): Segment of USBC1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 35.0000 mm): Rectangle on Edge.Cuts
+    @(129.4700 mm, 146.0200 mm): Segment of USBC1 on F.Silkscreen
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(139.8500 mm, 45.6600 mm): PTH pad [<no net>] of CN2
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(101.5625 mm, 130.1250 mm): PTH pad [<no net>] of SW1
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(101.5625 mm, 133.1250 mm): PTH pad [<no net>] of SW1
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(122.1000 mm, 139.7200 mm): PTH pad [<no net>] of USBC1
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(127.9000 mm, 139.7200 mm): PTH pad [<no net>] of USBC1
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2201 mm)
+    Rule: board setup constraints; warning
+    @(126.3000 mm, 128.7000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(126.3100 mm, 129.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2101 mm)
+    Rule: board setup constraints; warning
+    @(128.1700 mm, 51.8100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(128.1800 mm, 51.4000 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2401 mm)
+    Rule: board setup constraints; warning
+    @(138.2500 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(138.6900 mm, 59.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2401 mm)
+    Rule: board setup constraints; warning
+    @(116.5600 mm, 41.3400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(117.0000 mm, 41.3300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2300 mm)
+    Rule: board setup constraints; warning
+    @(139.0900 mm, 57.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(139.0900 mm, 57.3200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2101 mm)
+    Rule: board setup constraints; warning
+    @(115.4700 mm, 44.5300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(115.4600 mm, 44.1200 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2410 mm)
+    Rule: board setup constraints; warning
+    @(135.1800 mm, 53.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(134.7400 mm, 53.5800 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2205 mm)
+    Rule: board setup constraints; warning
+    @(130.4600 mm, 56.6100 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(130.4400 mm, 57.0300 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2301 mm)
+    Rule: board setup constraints; warning
+    @(138.6900 mm, 59.7400 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+    @(139.1200 mm, 59.7500 mm): Blind via [GND] on F.Cu SIG1 - In1.Cu GND
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2000 mm)
+    Rule: board setup constraints; warning
+    @(113.7307 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+    @(114.0807 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2101 mm)
+    Rule: board setup constraints; warning
+    @(113.7307 mm, 119.1100 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+    @(113.3707 mm, 119.1000 mm): Via [Net-(U2-L1)] on F.Cu SIG1 - B.Cu SIG2
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2300 mm)
+    Rule: board setup constraints; warning
+    @(114.1107 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+    @(113.7307 mm, 118.1100 mm): Via [Net-(U2-L2)] on F.Cu SIG1 - B.Cu SIG2
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(125.0000 mm, 104.4000 mm): Footprint REF**
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(100.9150 mm, 114.9550 mm): PCB text 'TPS63070RNMR' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.5150 mm, 133.7300 mm): PCB text 'BQ24075RGTR' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.2400 mm, 37.2300 mm): PCB text 'PCM5102APWR' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.7000 mm, 60.0000 mm): PCB text 'TPA6132A2RTER' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.5900 mm, 124.4050 mm): PCB text 'MAX17048G+T10' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.6150 mm, 136.4300 mm): PCB text 'TPD4E05U06DQAR' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(116.1000 mm, 106.6000 mm): PCB text 'BL' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.6000 mm, 106.6000 mm): PCB text 'CS' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(121.2000 mm, 106.6000 mm): PCB text 'DC' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(123.8000 mm, 106.6000 mm): PCB text 'RST' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(126.2000 mm, 106.6000 mm): PCB text 'SDA' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.9000 mm, 106.6000 mm): PCB text 'SCL
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.4000 mm, 106.6000 mm): PCB text 'VCC
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(133.9000 mm, 106.6000 mm): PCB text 'GND
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(142.7000 mm, 92.4750 mm): PCB text 'GND
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(143.7500 mm, 91.7000 mm): PCB text 'VCC
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(144.8000 mm, 92.5500 mm): PCB text 'SDA' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.8000 mm, 91.7500 mm): PCB text 'SCL
+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(106.4907 mm, 124.8500 mm): Reference field of C15
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(123.3650 mm, 122.2050 mm): Reference field of R6
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.7400 mm, 80.7050 mm): Reference field of R25
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(135.8000 mm, 95.1100 mm): Reference field of C35
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.9650 mm, 57.9800 mm): Reference field of C30
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.0600 mm, 142.6400 mm): Reference field of LED1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.9200 mm, 91.7100 mm): Reference field of C34
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.2400 mm, 50.2050 mm): Reference field of C21
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(103.7000 mm, 115.5000 mm): Reference field of U2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.4150 mm, 45.1800 mm): Reference field of C57
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.9907 mm, 112.5500 mm): Reference field of R15
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.5900 mm, 89.4300 mm): Reference field of R26
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.5650 mm, 136.8000 mm): Reference field of R28
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(134.1000 mm, 136.9000 mm): Reference field of D1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(111.3200 mm, 145.8550 mm): Reference field of LED2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(106.4900 mm, 130.7800 mm): Reference field of R16
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.4650 mm, 35.6050 mm): Reference field of C29
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(139.6900 mm, 56.2700 mm): Reference field of C33
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.3900 mm, 39.9550 mm): Reference field of R8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.8650 mm, 35.5800 mm): Reference field of C51
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(108.1400 mm, 69.9050 mm): Reference field of R40
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.4400 mm, 38.7800 mm): Reference field of C50
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.9650 mm, 48.5400 mm): Reference field of C53
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(132.8400 mm, 131.4050 mm): Reference field of R4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(136.7150 mm, 50.2550 mm): Reference field of C22
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.6400 mm, 55.7550 mm): Reference field of R12
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.0900 mm, 129.4550 mm): Reference field of C3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.5000 mm, 60.9000 mm): Reference field of U4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.4400 mm, 52.6300 mm): Reference field of R13
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(119.6100 mm, 134.5020 mm): Reference field of TP2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(121.4900 mm, 136.8300 mm): Reference field of R27
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.6900 mm, 42.4800 mm): Reference field of R9
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.1900 mm, 60.4800 mm): Reference field of R11
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.8650 mm, 102.3300 mm): Reference field of R45
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(144.1900 mm, 41.7300 mm): Reference field of CN2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(143.6900 mm, 54.9120 mm): Reference field of TP5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(120.0050 mm, 122.3450 mm): Reference field of R5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.8900 mm, 89.4050 mm): Reference field of R21
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.6400 mm, 58.7550 mm): Reference field of C31
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(122.3900 mm, 46.4550 mm): Reference field of C54
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.6900 mm, 42.3550 mm): Reference field of C17
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.7900 mm, 109.6800 mm): Reference field of R46
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.5650 mm, 79.8300 mm): Reference field of R24
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.4150 mm, 86.8300 mm): Reference field of R22
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.5900 mm, 46.2800 mm): Reference field of C55
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.4400 mm, 95.4800 mm): Reference field of R34
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(108.8157 mm, 113.6750 mm): Reference field of C8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(108.8157 mm, 111.6000 mm): Reference field of C9
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(132.9400 mm, 126.9800 mm): Reference field of C4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(142.5150 mm, 58.6550 mm): Reference field of L2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.0300 mm, 109.7000 mm): Reference field of TP3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.3907 mm, 112.9750 mm): Reference field of R17
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(104.0375 mm, 131.4400 mm): Reference field of SW1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(104.6750 mm, 93.9500 mm): Reference field of C38
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.2150 mm, 46.1050 mm): Reference field of C56
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(122.0400 mm, 132.9550 mm): Reference field of C2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(110.5407 mm, 116.1250 mm): Reference field of C11
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.4657 mm, 119.7500 mm): Reference field of C12
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(112.1750 mm, 96.0500 mm): Reference field of R50
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(113.0150 mm, 69.8550 mm): Reference field of R39
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(119.3900 mm, 71.0800 mm): Reference field of R19
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(113.4907 mm, 122.4750 mm): Reference field of C13
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.2400 mm, 141.8300 mm): Reference field of USBC1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(110.6750 mm, 101.2000 mm): Reference field of C40
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(116.2157 mm, 112.5500 mm): Reference field of R14
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(112.9100 mm, 131.2400 mm): Reference field of TP6
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(106.4157 mm, 122.4500 mm): Reference field of C14
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(134.6900 mm, 60.0800 mm): Reference field of C32
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.2150 mm, 122.4050 mm): Reference field of R7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.8650 mm, 75.8050 mm): Reference field of R23
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.3400 mm, 91.1800 mm): Reference field of TP4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(118.7150 mm, 131.9300 mm): Reference field of R3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.4150 mm, 97.1300 mm): Reference field of R35
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(108.8157 mm, 109.0000 mm): Reference field of C10
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(134.5900 mm, 133.4300 mm): Reference field of R1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(133.4150 mm, 128.6800 mm): Reference field of C1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(133.7000 mm, 125.0000 mm): Reference field of U3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.1000 mm, 134.3000 mm): Reference field of U1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.7950 mm, 135.0000 mm): Reference field of R2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(104.8000 mm, 95.8750 mm): Reference field of C39
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.9650 mm, 70.9400 mm): Reference field of R38
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.4325 mm, 80.4650 mm): Segment of U7 on F.Silkscreen
+    @(103.6175 mm, 82.8750 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(103.4325 mm, 83.0050 mm): Segment of U7 on F.Silkscreen
+    @(103.6175 mm, 82.8750 mm): Reference field of U7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.1200 mm, 144.3000 mm): Circle of LED1 on F.Silkscreen
+    @(115.1700 mm, 143.9000 mm): Pad 1 [Net-(LED1--)] of LED1 on F.Cu SIG1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.3800 mm, 144.2450 mm): Circle of LED2 on F.Silkscreen
+    @(111.4300 mm, 143.8450 mm): Pad 1 [Net-(LED2-K)] of LED2 on F.Cu SIG1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(108.8157 mm, 109.0000 mm): Reference field of C10
+    @(107.2200 mm, 108.7700 mm): PTH pad P$1 [<no net>] of 
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6150 mm, 92.0550 mm): Reference field of L3
+    @(136.4000 mm, 91.5750 mm): Pad 1 [GND] of C34 on F.Cu SIG1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.7250 mm, 110.9250 mm): Reference field of SW2
+    @(142.7800 mm, 108.7700 mm): PTH pad P$1 [<no net>] of 
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.6600 mm, 142.1020 mm): Reference field of TP1
+    @(134.7400 mm, 140.7800 mm): Pad 1 [VBAT] of CN1 on B.Cu SIG2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

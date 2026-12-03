@@ -1,0 +1,2 @@
+dependencies:
+  esphome/micro-flac: "0.2.0"
