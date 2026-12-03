@@ -90,21 +90,41 @@ Memory management was a big part of getting playback working properly. I used th
 
 See the [firmware folder](firmware/) for the source code and build instructions.
 
-## Building and debugging V1
+## Challenges I ran into
 
-I had the PCB manufactured, hand-soldered the components and programmed the ESP32-S3. I was able to get a fully functional player with audio playback, a display and physical controls.
+I had the PCB manufactured, hand-soldered the components and programmed the ESP32-S3. I eventually got a fully working player, but getting there involved quite a bit of troubleshooting on both the hardware and software sides.
 
-One of the more interesting problems I ran into was noise during playback. Because I had put so much effort into the PCB layout and power filtering, I was concerned that I had made a mistake in the hardware design. I started investigating it with my oscilloscope, but eventually found that the problem was actually in my firmware. I had not been allocating PSRAM correctly.
+### Power and initial bring-up
 
-After fixing the memory allocation, the noise I was hearing was gone. It was a good example of why it's important to look at both the hardware and software when debugging an embedded system, especially when the problem shows up in the analog output.
+One of the first mistakes I made was getting the polarity of the battery connector wrong. I corrected the connector wiring and was able to continue testing the power circuitry. I also ran into intermittent USB programming issues during bring-up, even when I had a stable 3.3 V supply at the ESP32-S3.
 
-I haven't measured the noise floor, THD+N or dynamic range with dedicated audio test equipment, so I can't put numbers on the audio performance yet.
+For V2, I want to make the power circuitry easier to test, double-check connector polarity, add a physical power switch and improve the EN/reset and programming circuitry. More accessible test points and clearer silkscreen should also make it easier to isolate problems instead of having to probe small component pads.
+
+### FLAC decoding and memory management
+
+Initially, every attempt to play a FLAC file would fail. After looking through the serial logs, I found that the decoder needed to allocate a 36,864-byte output buffer, but the largest available block of memory was only 31,744 bytes. There was enough free memory overall, just not enough in one suitable block.
+
+I corrected the way I was using PSRAM and configured the decoder to make use of the external memory. This allowed FLAC playback to work. I also had to be careful about which audio and display buffers were kept in internal RAM and which could be placed in PSRAM.
+
+### Tracking down audio noise
+
+Once I had playback working, I was still hearing noise through my headphones. I had spent a lot of time trying to keep noise out of the audio circuitry, so naturally I was concerned that I had made a mistake in my PCB layout or power supply design.
+
+I used my oscilloscope to investigate the issue and continued working through the firmware. After correcting my PSRAM allocation, the noise I was hearing was gone. This was one of the more interesting parts of the project for me because the problem was showing up at the analog output, even though the firmware was part of the cause.
+
+I haven't measured the noise floor, THD+N or dynamic range with dedicated audio test equipment yet. For V2, I want to improve the audio power supply and grounding and do more thorough testing of the finished audio stage.
+
+### Display, buttons and assembly
+
+I got the orientation of the display connector wrong, which made it difficult to fit the display the way I had intended. I also wasn't happy with the buttons I had chosen or how they would fit into the enclosure.
+
+Hand-soldering the smaller components was another challenge. I lifted a PCB pad during rework, which made troubleshooting and repairing that section of the board more difficult. For V2, I want to check the mechanical fit of the display and controls before ordering the PCB, pay more attention to assembly and rework access, and use a stencil where appropriate for the smaller ICs.
+
+V1 still gave me a fully functional prototype. The issues I ran into are a large part of why I want to build another revision rather than stop with the first board. I've included more details in my [bring-up and debugging notes](docs/bring-up.md).
 
 ## What I'm changing in V2
 
-V1 worked, but there were a few things I wasn't happy with. I had the display connector oriented incorrectly for the way I wanted to mount the screen, the buttons weren't ideal for the enclosure, and I ran into some issues with my hand-soldered components.
-
-I'm using what I learned from V1 to make a smaller, more practical player. Some of the things I'm working on are:
+I'm using what I learned from V1 to make a smaller, more practical player. Beyond fixing the issues above, I also want to improve the audio hardware and make the player easier to use and debug. Some of the things I'm working on are:
 
 - A more compact PCB, corrected display connector and better controls.
 - More test points, clearer silkscreen and easier access for programming and debugging.
