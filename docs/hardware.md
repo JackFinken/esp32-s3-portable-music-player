@@ -45,7 +45,7 @@ Using four layers gave me a dedicated ground reference and more room to route th
 
 ## KiCad files
 
-The [V1 archive](../ESP32S3_V1_Complete_GitHub_upload.zip) includes the KiCad 10.0 project, root schematic and six referenced sheets, PCB, BOM and fabrication files. The BOM identifies the ESP32-S3-WROOM-1-N16R8, MCP23008T-E/SS and Molex 5025700893 microSD connector.
+The [hardware folder](../hardware/) contains the KiCad 10.0 project, root schematic and six referenced sheets, PCB, BOM and fabrication files. The BOM identifies the ESP32-S3-WROOM-1-N16R8, MCP23008T-E/SS and Molex 5025700893 microSD connector.
 
 Some of the original EasyEDA2KiCad libraries and 3D models aren't included. The symbols and footprints used on the board are embedded in the project, but the external libraries may need to be restored for editing or rendering.
 
