@@ -1,15 +1,20 @@
 # V1 firmware
 
-This is the version of the firmware I was using when I got FLAC playback working on my custom PCB on September 23, 2026. The splash screen reads `FULL PLAYER V10 32BIT`. I wanted to keep the code that actually worked rather than refactor it just for GitHub.
+I wrote the firmware in C and C++ using ESP-IDF 5.5.3. The application handles music storage, FLAC decoding, audio output, the display and physical controls.
 
-## What's implemented
+## Audio playback
 
-- FLAC playback from a microSD card over 4-bit SDMMC, with a library of up to 128 tracks.
-- microFLAC decoding, 32-bit PCM over I2S, sample-rate switching, software volume and DAC/amplifier muting.
-- A custom RGB565 framebuffer for the ST7789 240 × 320 display, physical buttons and an ANO rotary encoder on a Seesaw I2C interface.
-- FreeRTOS playback tasks, explicit PSRAM/internal RAM allocation, USB serial diagnostics and a test-tone generator.
+The ESP32-S3 mounts the microSD card using 4-bit SDMMC and scans its directories for music, building a library of up to 128 tracks. When a track is selected, microFLAC decodes it into PCM samples. The firmware adjusts the I2S sample rate to match the file and sends 32-bit PCM samples to the external DAC. Software volume control scales the samples before output, and the DAC mute and headphone amplifier enable signals are sequenced when starting or stopping playback.
 
-I haven't added MP3 or WAV decoding or MAX17048 battery monitoring to this version.
+## User interface
+
+I used a custom RGB565 framebuffer for the 240 × 320 ST7789 display rather than a full GUI library. The physical buttons and ANO rotary encoder let me browse tracks, control playback and adjust volume. The playback task runs separately from the main loop using FreeRTOS so the player can still respond to inputs while music is playing.
+
+## Memory and debugging
+
+The firmware uses both PSRAM and internal RAM for audio and display buffers. I also added USB serial diagnostics and a test-tone generator to make it easier to test individual parts of the audio path.
+
+This version supports FLAC playback. MP3 and WAV decoding and MAX17048 battery monitoring are not implemented.
 
 ## Building the firmware
 
@@ -26,8 +31,8 @@ Replace `PORT` with the actual serial port. Check the pin assignments in [main/u
 
 ## FLAC decoder and memory allocation
 
-I used [microFLAC 0.2.0](https://github.com/esphome-libs/micro-flac). My local copy has changes to `src/alloc.h`, so I've included it in [components/micro-flac](components/micro-flac/) instead of relying on a fresh download of the library. The original manifest and dependency lock are in [provenance](provenance/). The application code and SDK configuration are unchanged; the manifest points to the local library.
+I included my modified copy of microFLAC 0.2.0 in [components/micro-flac](components/micro-flac/) because it contains changes to the memory allocation code in `src/alloc.h`. The project uses this local copy. The original dependency manifest and lock file are in [provenance](provenance/).
 
 The decoder and its bundled micro-ogg-demuxer retain their original license files. I haven't selected a license for my own project yet.
 
-I tested the original firmware on my board, but the reorganized project hasn't been compiled or flashed again since it was packaged.
+I tested this firmware on my board. I haven't rebuilt it since reorganizing the files for this repository.

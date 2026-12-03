@@ -2,7 +2,7 @@
 
 A portable music player that I designed and built from scratch using an ESP32-S3 and a custom four-layer PCB. It plays lossless FLAC files from a microSD card through wired headphones.
 
-**Current status:** I built and tested a fully working V1 prototype in September 2026. I'm now working on V2.
+**Current status:** I built and tested a fully working V1 prototype. I'm now working on V2.
 
 | Front of PCB | Back of PCB |
 | --- | --- |
@@ -80,19 +80,15 @@ For more details, see my [hardware design notes](docs/hardware.md).
 
 ## Firmware
 
-I wrote the firmware in C and C++ using ESP-IDF 5.5.3. The working version from September 23, 2026 includes:
+I wrote the firmware in C and C++ using ESP-IDF. My main focus was getting audio playback and the user interface to work together without interrupting the music.
 
-- FLAC decoding using microFLAC 0.2.0 and 32-bit PCM output over I2S.
-- Automatic I2S sample-rate changes to match the audio file.
-- A 4-bit SDMMC interface and recursive music library scanning for up to 128 tracks.
-- A custom framebuffer and UI for the 240 × 320 ST7789 display.
-- Physical buttons and an ANO rotary encoder using a Seesaw I2C interface.
-- Software volume control and sequenced muting of the DAC and headphone amplifier.
-- FreeRTOS playback tasks, PSRAM and internal RAM buffer management, USB serial diagnostics and a test-tone generator.
+When the player starts up, it mounts the microSD card using a 4-bit SDMMC interface and scans its directories for FLAC files. I used the microFLAC decoder to convert the files into PCM samples, which are sent to the DAC over a 32-bit I2S interface. The I2S sample rate is adjusted to match the audio file, and volume is controlled digitally before the samples are sent to the DAC.
 
-Although I originally called this an MP3 player, this version of the firmware actually plays FLAC files. I haven't added MP3 or WAV decoding yet.
+Playback runs in a separate FreeRTOS task so the ESP32-S3 can continue handling the display and physical controls. I built a simple user interface using a custom framebuffer for the 240 × 320 ST7789 display. The buttons and ANO rotary encoder are used to browse the music library, select tracks and adjust volume.
 
-See [firmware details and setup](firmware/README.md).
+Memory management was a big part of getting playback working properly. I used the ESP32-S3's PSRAM for larger buffers while keeping DMA-capable buffers in internal RAM. I also added mute and amplifier enable sequencing, a test-tone generator and USB serial diagnostics to help with testing the audio circuitry.
+
+See the [firmware folder](firmware/) for the source code and build instructions.
 
 ## Building and debugging V1
 
@@ -134,6 +130,3 @@ V2 is still in development. The [V2 plans](docs/v2-roadmap.md) go into more deta
 
 The source files can be browsed directly here. I've also kept the [V1 ZIP archive](ESP32S3_V1_Complete_GitHub_upload.zip) for anyone who wants to download the original package. See the firmware and hardware READMEs for build and library requirements.
 
-## About me
-
-I'm Jack Finken, a Computer and Electrical Engineering student. This was a personal project that gave me the opportunity to work on PCB design, digital audio, power management and embedded programming together, and to build something that combines engineering with my interest in music.
