@@ -1,21 +1,25 @@
-# V2 roadmap
+# Plans for V2
 
-**Status: planned / in development.** None of the following changes are represented as demonstrated V1 features.
+V1 worked, but I want to improve the audio circuitry, controls, mechanical design and overall size. I'm still working on the new schematic, so these are plans rather than features I've built and tested.
 
-V2 aims to retain the successful wired playback architecture while improving size, mechanical integration, audio circuitry, serviceability and usability.
-
-| Area | Planned change |
+| Area | What I want to improve |
 | --- | --- |
-| Audio | ES9219Q integrated DAC/headphone amplifier; dedicated low-noise supply |
-| Power | Retain charger and buck-boost approach; investigate separate audio and digital rails, hardware mute and physical power isolation |
-| Mechanical | Smaller PCB, corrected display connector orientation, improved buttons |
-| Debugging | More accessible test points, improved silkscreen, reliable EN/reset and programming access |
-| Storage | Evaluate greater storage capacity and flexibility |
-| Firmware | Improve interface responsiveness and evaluate software DSP (EQ, crossfeed, loudness) |
-| Wireless | Evaluate external antenna and compatible audio transport or separate Bluetooth subsystem |
+| Audio | Move to the ES9219Q DAC with an integrated headphone amplifier and a dedicated low-noise supply |
+| Power | Keep the charger and buck-boost approach, investigate separate audio and digital supplies, add hardware mute and physical power isolation |
+| Mechanical | Make the board smaller, fix the display connector orientation and improve the buttons |
+| Debugging | Add more test points, improve silkscreen and fix EN/reset and programming access |
+| Storage | Look into higher capacity and more flexible storage options |
+| Firmware | Improve UI responsiveness and experiment with software EQ, crossfeed and loudness |
+| Wireless | Investigate an external antenna and a compatible Bluetooth audio solution |
 
-The ESP32-S3 does not implement Bluetooth Classic A2DP. Antenna changes alone do not add support for conventional Bluetooth headphone audio. Wireless audio compatibility remains an architectural decision.
+## Audio and power
 
-Proposed power architecture: BQ24075 power path → TPS63070 buck-boost at a planned 3.6 V → separate regulated supplies for audio and processing. Final voltages, sequencing, current capability and ES9219Q support circuitry require schematic and datasheet verification.
+I'm currently planning to keep the BQ24075 charger and TPS63070 buck-boost converter, but run the converter at around 3.6 V and use separate regulated supplies for the audio circuitry and ESP32-S3. I still need to verify the supply voltages, current requirements, power sequencing and the ES9219Q support circuitry before finalizing the schematic.
 
-Success criteria include reliable bring-up, corrected mechanical fit, repeatable playback, improved serviceability and measured audio performance. No V2 performance improvement is claimed until tested.
+## Bluetooth
+
+I'd still like to support high-quality wireless headphones. The ESP32-S3 doesn't support Bluetooth Classic A2DP, and changing the antenna won't fix that limitation. I'm considering an external antenna for wireless connectivity and looking into whether a separate Bluetooth audio solution makes sense.
+
+## Testing
+
+I'd like V2 to be easier to assemble and debug, fit together properly in the enclosure and have more consistent playback. I also want to measure the audio performance rather than just rely on how it sounds.

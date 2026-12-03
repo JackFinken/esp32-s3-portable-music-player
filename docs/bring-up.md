@@ -1,25 +1,27 @@
-# Prototype bring-up and debugging
+# Building and debugging V1
 
-## Outcome
+## Getting the board working
 
-The first revision was fabricated, assembled and successfully operated as a functional portable music player. This is an engineering prototype, not a production-qualified device.
+I had the first revision manufactured, hand-soldered the components and programmed it myself. I was able to get a fully working music player with the power circuitry, ESP32-S3, SD card, display, controls and headphone output all working together.
 
-## Audible noise investigation
+## Tracking down the audio noise
 
-During initial playback, audible noise prompted oscilloscope-based investigation of the hardware. The underlying issue was ultimately traced to incorrect PSRAM allocation in the firmware. Correcting the allocation eliminated the observed noise.
+During my initial playback testing, I noticed noise in the headphone output. Since I was working with a switching regulator and sensitive audio circuitry on the same board, I started by using my oscilloscope to investigate the hardware.
 
-The important distinction is that the symptom appeared at the analog output, but its source was in the digital firmware. It reinforced the importance of considering memory management and the complete playback pipeline when investigating audio artifacts.
+Eventually I traced the problem back to the way I was allocating PSRAM in my firmware. Once I corrected the memory allocation, the audible noise went away.
 
-## Mechanical and assembly lessons
+This was probably one of the more useful things I learned from V1. I had spent a lot of time trying to prevent hardware noise, but the problem I was actually hearing came from software.
 
-- Display connector orientation did not match the intended physical arrangement.
-- Button selection and placement need improvement.
-- Hand-soldered components presented assembly issues.
+## Things I'd do differently
 
-These observations motivate a new revision despite the successful initial operation.
+- I got the display connector orientation wrong for the intended mounting position.
+- I wasn't happy with the buttons or how they would fit into the enclosure.
+- I had some issues with components I had hand-soldered.
 
-## Verification limits
+The board worked, but these are some of the reasons I decided to make a V2 rather than keep refining the original board.
 
-Functional operation and noise resolution are based on prototype testing. No instrumented THD+N, dynamic range, noise floor, battery endurance or maximum verified sample rate is published here.
+## Further testing
 
-For future validation, record test conditions, supply voltages, headphone load, audio format, oscilloscope captures and firmware revision. Preserve representative playback and interface demonstrations.
+So far, my testing has been focused on getting the player working and eliminating the noise I could hear. I haven't measured THD+N, dynamic range, noise floor, battery life or the maximum supported sample rate.
+
+For V2, I'd like to do more repeatable testing with different headphone loads and audio files, and save scope captures along with the firmware version and test conditions.

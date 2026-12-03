@@ -1,37 +1,52 @@
-# V1 hardware architecture
+# V1 hardware design
 
-The as-built prototype integrates power management, digital processing and audio output on a 50 × 110 mm, 1.6 mm four-layer PCB.
+I designed the player in KiCad around a 50 × 110 mm, 1.6 mm thick four-layer PCB. My main goal was to fit everything onto one board while keeping the audio circuitry as far away from the switching power circuitry as possible.
 
-## Audio signal chain
+## Audio
 
-The ESP32-S3 transfers decoded PCM samples over I2S to the PCM5102A stereo DAC. Its analog outputs feed a TPA6132A2 headphone amplifier and a 3.5 mm jack. The dedicated amplifier separates the headphone-driving requirement from the DAC.
+I used a PCM5102A stereo DAC connected to the ESP32-S3 over I2S and a TPA6132A2 headphone amplifier to drive the 3.5 mm jack. Having a separate headphone amplifier meant I didn't have to rely on the DAC to drive headphones directly.
 
 ## Power
 
-USB-C supplies the BQ24075 single-cell charger and power-path controller. The TPS63070 buck-boost generates the system's 3.3 V rail as the battery voltage changes. The MAX17048 monitors battery state of charge. The prototype uses a nominal 3.7 V, 3000 mAh battery.
+The player uses a nominal 3.7 V, 3000 mAh battery. I chose the BQ24075 to handle charging and power-path management over USB-C. The TPS63070 buck-boost converter provides a regulated 3.3 V supply as the battery voltage changes.
 
-L2 (600 Ω nominal impedance) filters the AUDIO_3V3 branch, and L3 (220 Ω nominal impedance) filters the SD_3V3 branch. Local decoupling complements the filters. Component placement separates the audio circuitry from the switching power section.
+I added a MAX17048 fuel gauge for battery monitoring, although I haven't implemented communication with it in the V1 firmware.
 
-## Digital interfaces
+I used two ferrite beads to filter separate power branches:
 
-- I2S: DAC audio data and clocks.
-- SPI: TFT display.
-- SD interface: removable microSD music storage.
-- I2C: MAX17048 fuel gauge and MCP23008T-E/SS GPIO expansion. The published firmware snapshot does not implement MAX17048 monitoring.
-- Physical buttons and rotary encoder: navigation and playback control.
-- USB: firmware programming and debugging.
+- L2: 600 Ω nominal impedance on AUDIO_3V3.
+- L3: 220 Ω nominal impedance on SD_3V3.
 
-## PCB stackup
+I also used local decoupling and kept the DAC and amplifier away from the buck-boost converter and inductor.
+
+## Interfaces and controls
+
+| Interface | What I used it for |
+| --- | --- |
+| I2S | Audio data and clocks for the DAC |
+| SPI | TFT display |
+| 4-bit SDMMC | microSD music storage |
+| I2C | MCP23008T-E/SS GPIO expander and MAX17048 fuel gauge |
+| Buttons and rotary encoder | Navigation and playback control |
+| USB | Programming and debugging |
+
+I included a GPIO expander because I wanted more flexibility with the controls without dedicating as many ESP32-S3 pins to them.
+
+## PCB layers
 
 | Layer | Purpose |
 | --- | --- |
-| L1 | Primary signal routing and component placement |
-| L2 | Ground reference |
+| L1 | Main signal routing and component placement |
+| L2 | Ground plane |
 | L3 | Power distribution |
 | L4 | Additional signal routing |
 
-The layout prioritizes physical separation between noise-sensitive analog circuits and the buck-boost converter, short supply decoupling paths, and a dedicated ground reference.
+Using four layers gave me a dedicated ground reference and more room to route the signals. I tried to keep return paths and decoupling connections short and avoid routing sensitive audio circuitry near the switching converter.
 
-## Source status
+## KiCad files
 
-The supplied KiCad 10.0 project contains the root schematic and all six referenced sheets, the PCB, BOM and archived fabrication outputs. The PCB outline confirms 50 × 110 mm and nominal thickness 1.6 mm. The BOM confirms ESP32-S3-WROOM-1-N16R8, MCP23008T-E/SS and Molex 5025700893. The external EasyEDA2KiCad libraries and 3D models are not included; the used symbols and placed footprints are embedded in the schematic and board. Source files and renders are prepared for upload. The archived August 21 DRC report is not a fresh check of the final board: the later report lists 231 warnings, zero errors and zero unconnected pads. Re-run ERC/DRC and verify fabrication files before manufacturing.
+The [V1 archive](../ESP32S3_V1_Complete_GitHub_upload.zip) includes the KiCad 10.0 project, root schematic and six referenced sheets, PCB, BOM and fabrication files. The BOM identifies the ESP32-S3-WROOM-1-N16R8, MCP23008T-E/SS and Molex 5025700893 microSD connector.
+
+Some of the original EasyEDA2KiCad libraries and 3D models aren't included. The symbols and footprints used on the board are embedded in the project, but the external libraries may need to be restored for editing or rendering.
+
+The later saved DRC report shows 0 errors, 0 unconnected pads and 231 warnings. That is a historical report, not a new check of the final PCB. If you're using these files to manufacture a board, rerun ERC and DRC and check the fabrication outputs first.

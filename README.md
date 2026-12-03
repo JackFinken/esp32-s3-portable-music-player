@@ -1,18 +1,20 @@
 # ESP32-S3 Portable Music Player
 
-**Custom hardware • Embedded firmware • Low-noise mixed-signal design**
+A portable music player that I designed and built from scratch using an ESP32-S3 and a custom four-layer PCB. It plays lossless FLAC files from a microSD card through wired headphones.
 
-A battery-powered digital audio player built around an ESP32-S3 and a custom four-layer PCB, designed for portable listening through wired headphones.
-
-**V1: assembled and successfully operated | V2: in development**
+**Current status:** I built and tested a fully working V1 prototype in September 2026. I'm now working on V2.
 
 ## Why I built it
 
-I enjoy listening to music and wanted to build a dedicated portable player capable of handling high-bit-depth, lossless audio files such as FLAC, with a responsive interface and clean headphone output. Rather than assembling a collection of breakout boards, I wanted to integrate the entire system onto a single PCB and develop the firmware that ties it together.
+I've always enjoyed listening to music, and I wanted to build a portable player that I would actually use. My goal was to be able to listen to high-bit-depth, lossless audio files with a simple, responsive interface and clean audio output.
 
-High-quality wireless audio was an initial goal, but the ESP32-S3 does not support Bluetooth Classic audio (A2DP). I therefore focused V1 on wired playback rather than compromising the audio path or adding a separate Bluetooth subsystem.
+I initially wanted to support both wired headphones and high-quality Bluetooth audio. However, the ESP32-S3 doesn't support Bluetooth Classic or A2DP, so I decided to focus on getting the best wired audio experience I could with V1.
 
-## System architecture
+I started with individual breakout boards to test the different components before designing a custom PCB in KiCad. I wanted to bring the audio circuitry, power management, storage, display and controls together on one board and write the firmware to run it.
+
+## How it works
+
+The ESP32-S3 reads FLAC files from the microSD card, decodes them into PCM samples and sends the audio over I2S to the external DAC. The analog signal then goes through a dedicated headphone amplifier to the 3.5 mm jack.
 
 ```mermaid
 flowchart LR
@@ -40,6 +42,8 @@ flowchart LR
     BAT --> FG[MAX17048 fuel gauge]
 ```
 
+The MAX17048 is included in the hardware design, although I haven't implemented battery monitoring in this version of the firmware.
+
 ## Hardware
 
 | Subsystem | Component | Role |
@@ -56,59 +60,72 @@ flowchart LR
 | USB | USB-C + TPD4E05U06DQAR | Charging, programming/debug and ESD protection |
 | PCB | 50 × 110 mm, 1.6 mm, four layers | Integrated power, digital and analog circuitry |
 
-### Designing for low noise
+### PCB design and audio noise
 
-Clean headphone audio was a central design requirement. Switching regulators, digital interfaces and storage activity can introduce interference into sensitive analog circuitry, particularly when they share a compact board.
+One of my biggest concerns when designing the PCB was keeping noise out of the audio circuitry. With a switching regulator, digital interfaces and sensitive analog components all on the same board, I wanted to be careful about both the placement of components and how I routed power.
 
-I placed the DAC and headphone amplifier away from the buck-boost converter and its inductor, used ferrite-bead filtering on the audio (L2, 600 Ω nominal impedance) and microSD (L3, 220 Ω nominal impedance) power branches, and included local decoupling close to the IC supply pins. The four-layer stackup uses dedicated ground and power layers with signal routing primarily on the outer layers. A continuous ground reference, controlled return paths, compact switching-current loops, and antenna clearance were layout considerations.
+I kept the DAC and headphone amplifier away from the buck-boost converter and its inductor. I also used separate ferrite-bead filters on the audio and microSD power supplies (600 Ω and 220 Ω nominal impedance, respectively), along with decoupling capacitors close to the ICs.
 
-These choices were intended to minimize audible interference while maintaining a compact design. They are design measures, not a claim of independently measured noise-floor or distortion performance.
+The PCB is 50 × 110 mm and 1.6 mm thick. I used four layers so I could have a dedicated ground plane and power layer while routing most signals on the top and bottom layers. I paid particular attention to return paths, the switching regulator layout and antenna clearance.
+
+I added an MCP23008 I2C GPIO expander to give myself more I/O for the controls without using up as many pins on the ESP32-S3.
+
+For more details, see my [hardware design notes](docs/hardware.md).
 
 ## Firmware
 
-The V1 firmware was developed in C and C++ using ESP-IDF 5.5.3. The September 23, 2026 snapshot implements FLAC playback using microFLAC 0.2.0, recursive microSD library scanning (up to 128 tracks), 32-bit PCM over I2S, dynamic sample-rate configuration, software volume control, and DAC/amplifier mute sequencing.
+I wrote the firmware in C and C++ using ESP-IDF 5.5.3. The working version from September 23, 2026 includes:
 
-The interface uses a custom framebuffer on a 240 × 320 ST7789 display, physical buttons and an ANO encoder on a dedicated Seesaw I2C interface. FreeRTOS playback tasks, USB serial diagnostics, a test-tone generator and explicit PSRAM/internal memory allocation support bring-up and debugging.
+- FLAC decoding using microFLAC 0.2.0 and 32-bit PCM output over I2S.
+- Automatic I2S sample-rate changes to match the audio file.
+- A 4-bit SDMMC interface and recursive music library scanning for up to 128 tracks.
+- A custom framebuffer and UI for the 240 × 320 ST7789 display.
+- Physical buttons and an ANO rotary encoder using a Seesaw I2C interface.
+- Software volume control and sequenced muting of the DAC and headphone amplifier.
+- FreeRTOS playback tasks, PSRAM and internal RAM buffer management, USB serial diagnostics and a test-tone generator.
 
-This firmware snapshot supports FLAC, not MP3 or WAV decoding. Battery monitoring is a hardware feature; MAX17048 communication is not implemented in this snapshot. See [firmware documentation](firmware/README.md) for source availability and build status.
+Although I originally called this an MP3 player, this version of the firmware actually plays FLAC files. I haven't added MP3 or WAV decoding yet.
 
-## Bring-up and debugging
+See [firmware details and setup](firmware/README.md).
 
-V1 was fabricated, hand-assembled, programmed and brought up as a fully functional music player. The power system, microcontroller, storage, display/control interfaces and audio path were integrated into a working build.
+## Building and debugging V1
 
-During early playback testing, I encountered audible noise. Given the mixed-signal design, I initially investigated the hardware using an oscilloscope. The eventual cause was an error in how I had allocated PSRAM in firmware, rather than the analog layout or power circuitry. After correcting the memory allocation, the observed audible noise disappeared.
+I had the PCB manufactured, hand-soldered the components and programmed the ESP32-S3. I was able to get a fully functional player with audio playback, a display and physical controls.
 
-This was an important lesson in debugging embedded systems: a symptom at the analog output can originate in software, and investigating the complete signal chain is more useful than assuming the most obvious subsystem is responsible.
+One of the more interesting problems I ran into was noise during playback. Because I had put so much effort into the PCB layout and power filtering, I was concerned that I had made a mistake in the hardware design. I started investigating it with my oscilloscope, but eventually found that the problem was actually in my firmware. I had not been allocating PSRAM correctly.
 
-## Lessons from V1 and the next revision
+After fixing the memory allocation, the noise I was hearing was gone. It was a good example of why it's important to look at both the hardware and software when debugging an embedded system, especially when the problem shows up in the analog output.
 
-Although V1 successfully operated, the physical design exposed several areas for improvement. The display connector orientation was incorrect for the intended mechanical arrangement, the buttons were not ideal for the enclosure, and some hand-soldered components presented assembly and reliability issues.
+I haven't measured the noise floor, THD+N or dynamic range with dedicated audio test equipment, so I can't put numbers on the audio performance yet.
 
-V2 is a separate design iteration focused on improving assembly, usability and audio performance without losing what worked in V1. Planned changes include:
+## What I'm changing in V2
 
-- More compact hardware and improved display connector orientation.
-- Better physical controls, silkscreen and accessible test points.
-- Improved power isolation and hardware audio muting.
-- A revised audio stage using the ES9219Q DAC/headphone amplifier, with a dedicated low-noise supply.
-- Greater storage flexibility and improved wireless options, subject to Bluetooth audio compatibility.
+V1 worked, but there were a few things I wasn't happy with. I had the display connector oriented incorrectly for the way I wanted to mount the screen, the buttons weren't ideal for the enclosure, and I ran into some issues with my hand-soldered components.
 
-See [V2 roadmap](docs/v2-roadmap.md) for the distinction between proposed and implemented features.
+I'm using what I learned from V1 to make a smaller, more practical player. Some of the things I'm working on are:
 
-## Repository contents
+- A more compact PCB, corrected display connector and better controls.
+- More test points, clearer silkscreen and easier access for programming and debugging.
+- Physical power isolation and hardware audio muting.
+- An ES9219Q DAC with an integrated headphone amplifier and a dedicated low-noise power supply.
+- More storage options and better wireless connectivity, depending on what Bluetooth audio hardware I end up using.
 
-| Path | Contents |
+V2 is still in development. The [V2 plans](docs/v2-roadmap.md) go into more detail about the changes I'm considering.
+
+## Project files
+
+The V1 hardware, firmware and PCB renders are currently available together in the [project archive](ESP32S3_V1_Complete_GitHub_upload.zip). Download and extract the ZIP to view the KiCad project and ESP-IDF source files.
+
+| Location | What's in it |
 | --- | --- |
-| [docs/hardware.md](docs/hardware.md) | V1 hardware and PCB design notes |
-| [docs/bring-up.md](docs/bring-up.md) | Debugging experience and validation status |
-| [docs/v2-roadmap.md](docs/v2-roadmap.md) | Planned next-revision improvements |
-| [hardware/](hardware/) | Publication status for KiCad source and manufacturing files |
-| [firmware/](firmware/) | V1 ESP-IDF firmware and build information |
-| [media/](media/) | Location for real board photographs and renders |
+| [Project archive](ESP32S3_V1_Complete_GitHub_upload.zip) | V1 hardware, firmware, BOM, manufacturing files and design renders |
+| [Hardware notes](docs/hardware.md) | Component choices, power and PCB layout |
+| [Debugging notes](docs/bring-up.md) | What went wrong during testing and how I fixed it |
+| [V2 plans](docs/v2-roadmap.md) | Changes I'm working on for the next revision |
+| [Firmware](firmware/README.md) | Firmware version, dependencies and build notes |
+| [Hardware](hardware/README.md) | KiCad files and library requirements |
+| [Media](media/README.md) | PCB renders and photos |
 
-This repository documents the working V1 prototype. The supplied KiCad archive confirms the component selections, board dimensions and four-layer layout. The prepared schematic, PCB sources, manufacturing exports and CAD renders are pending upload; physical prototype photographs are also pending. See the linked firmware directory for its current publication and validation status. No instrumented audio-performance measurements are claimed.
+## About me
 
-## Author
-
-Jack Finken — Computer and Electrical Engineering student
-
-Personal engineering project combining PCB design, mixed-signal electronics, power management, embedded software and hands-on hardware debugging.
+I'm Jack Finken, a Computer and Electrical Engineering student. This was a personal project that gave me the opportunity to work on PCB design, digital audio, power management and embedded programming together, and to build something that combines engineering with my interest in music.
